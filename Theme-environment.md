@@ -1,3 +1,4 @@
+## Development environment
 
 `nvm install 18.16.0` or: `nvm use 18.16.0`
 
@@ -8,3 +9,6 @@
 Check available tasks under `/var/www/html/wp-content/themes/genesis-child-chapters/`
 
 `gulp --tasks`
+
+## Creating a new theme release
+- Updating version under ‎plugin-update-checker/examples/theme.json and push to repository
