@@ -16,3 +16,5 @@ Check available tasks under `/var/www/html/wp-content/themes/genesis-child-chapt
 - Update version under ‎plugin-update-checker/examples/theme.json and push to repository
 
 - To test availability of a new theme release: change version in style.css - the theme should now indicate an available update.
+
+- Do not test this on a development site as an update will remove the .git folder
