@@ -11,4 +11,4 @@ Check available tasks under `/var/www/html/wp-content/themes/genesis-child-chapt
 `gulp --tasks`
 
 ## Creating a new theme release
-- Updating version under ‎plugin-update-checker/examples/theme.json and push to repository
+- Update version under ‎plugin-update-checker/examples/theme.json and push to repository
