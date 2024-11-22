@@ -11,3 +11,5 @@ Theme at `/var/www/html/wp-content/themes/genesis-child-chapters/`
 `npm install` that will install dev resources under `node_modules`
 
 Check available tasks: `gulp --tasks`
+
+When issueing a new version, trigger an update notification for sites using the theme, update the parameter `version` in `style.css`
