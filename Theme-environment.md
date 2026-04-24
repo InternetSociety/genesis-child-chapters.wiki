@@ -2,6 +2,8 @@
 
 Theme at `/var/www/html/wp-content/themes/genesis-child-chapters/`
 
+`php -v PHP 8.4.20`
+
 `nvm install 18.16.0` or: `nvm use 18.16.0`
 
 `node -v 18.16.0`
